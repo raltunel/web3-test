@@ -1,0 +1,123 @@
+.app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid #333;
+}
+
+.app-header h1 {
+  margin: 0;
+  color: #646cff;
+  font-size: 2rem;
+}
+
+.card {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 1rem 0;
+}
+
+.wallet-info .card {
+  text-align: left;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.wallet-info .card p {
+  margin: 0.5rem 0;
+  word-break: break-all;
+}
+
+.welcome .card {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.welcome ul {
+  text-align: left;
+  margin: 1rem 0;
+}
+
+.welcome li {
+  margin: 0.5rem 0;
+  color: #61dafb;
+}
+
+.disconnect-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.disconnect-btn:hover {
+  background: #d32f2f;
+}
+
+.contract-interaction {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contract-interaction h3 {
+  color: #646cff;
+  margin-bottom: 1.5rem;
+}
+
+.balance-section, .transfer-section {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 6px;
+}
+
+.form-group {
+  margin: 1rem 0;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #ccc;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #333;
+  border-radius: 4px;
+  background: #1a1a1a;
+  color: white;
+  font-size: 1rem;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #646cff;
+}
+
+.transaction-status {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  font-family: monospace;
+  word-break: break-all;
+}
